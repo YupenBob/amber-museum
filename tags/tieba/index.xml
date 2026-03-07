@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>tieba on My New Hugo Site</title>
+    <link>http://example.org/tags/tieba/</link>
+    <description>Recent content in tieba on My New Hugo Site</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 25 Dec 2015 00:00:00 +0000</lastBuildDate><atom:link href="http://example.org/tags/tieba/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>【技术向】协议：WebSocket详解与实践</title>
+      <link>http://example.org/protocol/040-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEwebsocket%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Fri, 25 Dec 2015 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/protocol/040-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEwebsocket%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍协议 - WebSocket的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有进阶基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 8/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】编译：词法分析详解与实践</title>
+      <link>http://example.org/assembly/060-%E6%8A%80%E6%9C%AF%E5%90%91%E7%BC%96%E8%AF%91%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Wed, 04 Nov 2015 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/060-%E6%8A%80%E6%9C%AF%E5%90%91%E7%BC%96%E8%AF%91%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析编译 - 词法分析的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 6.0/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 8/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】协议：TCP/IP详解与实践</title>
+      <link>http://example.org/protocol/039-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEtcpip%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sun, 25 Oct 2015 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/protocol/039-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEtcpip%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍协议 - TCP/IP的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有基础基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 8/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】汇编：ARM详解与实践</title>
+      <link>http://example.org/assembly/037-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96arm%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sat, 26 Sep 2015 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/037-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96arm%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍汇编 - ARM的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有进阶基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 8/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】汇编：内存寻址详解与实践</title>
+      <link>http://example.org/assembly/035-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96%E5%86%85%E5%AD%98%E5%AF%BB%E5%9D%80%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sat, 13 Jun 2015 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/035-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96%E5%86%85%E5%AD%98%E5%AF%BB%E5%9D%80%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍汇编 - 内存寻址的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有进阶基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 8/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】汇编：寄存器详解与实践</title>
+      <link>http://example.org/assembly/036-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96%E5%AF%84%E5%AD%98%E5%99%A8%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Fri, 22 May 2015 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/036-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96%E5%AF%84%E5%AD%98%E5%99%A8%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍汇编 - 寄存器的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有基础基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 8/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】内核：内存管理详解与实践</title>
+      <link>http://example.org/assembly/013-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E5%86%85%E5%AD%98%E7%AE%A1%E7%90%86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Thu, 02 Apr 2015 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/013-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E5%86%85%E5%AD%98%E7%AE%A1%E7%90%86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析内核 - 内存管理的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 7.5/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 8/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】内核：驱动模型详解与实践</title>
+      <link>http://example.org/hardware/038-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Wed, 25 Feb 2015 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/038-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍内核 - 驱动模型的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有一定基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 8/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】编译：代码生成详解与实践</title>
+      <link>http://example.org/algorithm/042-%E6%8A%80%E6%9C%AF%E5%90%91%E7%BC%96%E8%AF%91%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sat, 21 Feb 2015 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/042-%E6%8A%80%E6%9C%AF%E5%90%91%E7%BC%96%E8%AF%91%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍编译 - 代码生成的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有一定基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 8/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】内核：驱动模型详解与实践</title>
+      <link>http://example.org/hardware/089-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sat, 20 Dec 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/089-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>手写实现一个简化版的内核 - 驱动模型，帮助理解其工作原理。代码精简但功能完整，适合学习和参考。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 6.0/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】协议：QUIC详解与实践</title>
+      <link>http://example.org/protocol/027-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEquic%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Fri, 03 Oct 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/protocol/027-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEquic%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍协议 - QUIC的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有进阶基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】协议：QUIC详解与实践</title>
+      <link>http://example.org/assembly/055-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEquic%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sun, 28 Sep 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/055-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEquic%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析协议 - QUIC的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 6.0/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】内核：驱动模型详解与实践</title>
+      <link>http://example.org/assembly/009-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Mon, 08 Sep 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/009-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析内核 - 驱动模型的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 7.5/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>Linux 内核源码分析 - 进程调度器 CFS 算法深度解析</title>
+      <link>http://example.org/algorithm/002-linux-%E5%86%85%E6%A0%B8%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90-%E8%BF%9B%E7%A8%8B%E8%B0%83%E5%BA%A6%E5%99%A8-cfs-%E7%AE%97%E6%B3%95%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90/</link>
+      <pubDate>Wed, 20 Aug 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/002-linux-%E5%86%85%E6%A0%B8%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90-%E8%BF%9B%E7%A8%8B%E8%B0%83%E5%BA%A6%E5%99%A8-cfs-%E7%AE%97%E6%B3%95%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90/</guid>
+      <description>深入分析 Linux 2.6 内核的进程调度器实现，包括 CFS 调度算法的核心数据结构和调度流程。本文从源码级别讲解 rq 运行队列、task_struct 进程描述符、vruntime 虚拟运行时等关键概念，并通过实际代码示例展示调度器如何选择下一个执行进程。还讨论了完全公平调度器的设计哲学、红黑树在调度中的应用、以及实时进程与普通进程的调度差异。适合想深入理解操作系统原理的开发者阅读。
+📊 评分详情    维度 得分     技术深度 9.0/10   实用性 5/10   原创性 5/10   影响力 6/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】逆向：OllyDbg详解与实践</title>
+      <link>http://example.org/assembly/056-%E6%8A%80%E6%9C%AF%E5%90%91%E9%80%86%E5%90%91ollydbg%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Mon, 04 Aug 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/056-%E6%8A%80%E6%9C%AF%E5%90%91%E9%80%86%E5%90%91ollydbg%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析逆向 - OllyDbg的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 6.0/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】驱动：Linux Driver详解与实践</title>
+      <link>http://example.org/assembly/052-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8linux-driver%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Tue, 15 Jul 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/052-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8linux-driver%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析驱动 - Linux Driver的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 6.0/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】逆向：脱壳详解与实践</title>
+      <link>http://example.org/algorithm/030-%E6%8A%80%E6%9C%AF%E5%90%91%E9%80%86%E5%90%91%E8%84%B1%E5%A3%B3%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Tue, 08 Jul 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/030-%E6%8A%80%E6%9C%AF%E5%90%91%E9%80%86%E5%90%91%E8%84%B1%E5%A3%B3%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍逆向 - 脱壳的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有进阶基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】逆向：加密算法详解与实践</title>
+      <link>http://example.org/assembly/011-%E6%8A%80%E6%9C%AF%E5%90%91%E9%80%86%E5%90%91%E5%8A%A0%E5%AF%86%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Mon, 19 May 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/011-%E6%8A%80%E6%9C%AF%E5%90%91%E9%80%86%E5%90%91%E5%8A%A0%E5%AF%86%E7%AE%97%E6%B3%95%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析逆向 - 加密算法的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 7.5/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】逆向：OllyDbg详解与实践</title>
+      <link>http://example.org/algorithm/092-%E6%8A%80%E6%9C%AF%E5%90%91%E9%80%86%E5%90%91ollydbg%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Thu, 01 May 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/092-%E6%8A%80%E6%9C%AF%E5%90%91%E9%80%86%E5%90%91ollydbg%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>手写实现一个简化版的逆向 - OllyDbg，帮助理解其工作原理。代码精简但功能完整，适合学习和参考。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 6.0/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】算法：排序详解与实践</title>
+      <link>http://example.org/algorithm/090-%E6%8A%80%E6%9C%AF%E5%90%91%E7%AE%97%E6%B3%95%E6%8E%92%E5%BA%8F%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Thu, 10 Apr 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/090-%E6%8A%80%E6%9C%AF%E5%90%91%E7%AE%97%E6%B3%95%E6%8E%92%E5%BA%8F%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>手写实现一个简化版的算法 - 排序，帮助理解其工作原理。代码精简但功能完整，适合学习和参考。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 6.0/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>TCP/IP 协议栈实现原理 - 从数据包到 socket 完整实现</title>
+      <link>http://example.org/protocol/025-tcpip-%E5%8D%8F%E8%AE%AE%E6%A0%88%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86-%E4%BB%8E%E6%95%B0%E6%8D%AE%E5%8C%85%E5%88%B0-socket-%E5%AE%8C%E6%95%B4%E5%AE%9E%E7%8E%B0/</link>
+      <pubDate>Mon, 10 Mar 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/protocol/025-tcpip-%E5%8D%8F%E8%AE%AE%E6%A0%88%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86-%E4%BB%8E%E6%95%B0%E6%8D%AE%E5%8C%85%E5%88%B0-socket-%E5%AE%8C%E6%95%B4%E5%AE%9E%E7%8E%B0/</guid>
+      <description>手写一个简单的 TCP/IP 协议栈，理解网络编程的本质。涵盖以太网帧结构、IP 路由选择、TCP 状态机、UDP 协议、ICMP 协议等核心内容。本文从链路层开始，逐层向上讲解各层协议的数据格式、处理流程、以及关键算法。包括 ARP 地址解析、IP 分片重组、TCP 三次握手和四次挥手、滑动窗口流量控制、拥塞控制算法等。使用 C 语言实现了一个可在 Linux TUN/TAP 设备上运行的简化协议栈，完整代码开源。
+📊 评分详情    维度 得分     技术深度 6.0/10   实用性 6.0/10   原创性 5/10   影响力 8/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】逆向：混淆详解与实践</title>
+      <link>http://example.org/algorithm/091-%E6%8A%80%E6%9C%AF%E5%90%91%E9%80%86%E5%90%91%E6%B7%B7%E6%B7%86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Wed, 05 Mar 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/091-%E6%8A%80%E6%9C%AF%E5%90%91%E9%80%86%E5%90%91%E6%B7%B7%E6%B7%86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>手写实现一个简化版的逆向 - 混淆，帮助理解其工作原理。代码精简但功能完整，适合学习和参考。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 6.0/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】汇编：x86详解与实践</title>
+      <link>http://example.org/assembly/008-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96x86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Fri, 21 Feb 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/008-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96x86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析汇编 - x86的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 7.5/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】协议：WebSocket详解与实践</title>
+      <link>http://example.org/protocol/054-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEwebsocket%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Thu, 05 Dec 2013 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/protocol/054-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEwebsocket%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析协议 - WebSocket的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 6.0/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>红黑树 vs AVL 树 - 算法性能对比分析与 C&#43;&#43; 实现</title>
+      <link>http://example.org/algorithm/059-%E7%BA%A2%E9%BB%91%E6%A0%91-vs-avl-%E6%A0%91-%E7%AE%97%E6%B3%95%E6%80%A7%E8%83%BD%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90%E4%B8%8E-c-%E5%AE%9E%E7%8E%B0/</link>
+      <pubDate>Wed, 25 Sep 2013 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/059-%E7%BA%A2%E9%BB%91%E6%A0%91-vs-avl-%E6%A0%91-%E7%AE%97%E6%B3%95%E6%80%A7%E8%83%BD%E5%AF%B9%E6%AF%94%E5%88%86%E6%9E%90%E4%B8%8E-c-%E5%AE%9E%E7%8E%B0/</guid>
+      <description>通过实际测试对比红黑树和 AVL 树在不同场景下的性能表现，附带完整 C++ 实现代码。本文详细讲解两种自平衡二叉搜索树的原理、插入删除操作的旋转策略、以及各自的应用场景。红黑树在 STL map 中的应用、AVL 树在数据库索引中的优势、以及两者在查找/插入/删除操作上的时间复杂度对比。包含完整的性能测试代码和测试结果分析，使用随机数据和有序数据分别测试，给出实际项目中的选型建议。
+📊 评分详情    维度 得分     技术深度 6.0/10   实用性 6.0/10   原创性 5/10   影响力 6/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】编译：LLVM详解与实践</title>
+      <link>http://example.org/algorithm/031-%E6%8A%80%E6%9C%AF%E5%90%91%E7%BC%96%E8%AF%91llvm%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Mon, 09 Sep 2013 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/031-%E6%8A%80%E6%9C%AF%E5%90%91%E7%BC%96%E8%AF%91llvm%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍编译 - LLVM的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有基础基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】内核：文件系统详解与实践</title>
+      <link>http://example.org/algorithm/026-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sat, 24 Aug 2013 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/026-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍内核 - 文件系统的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有进阶基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】协议：TCP/IP详解与实践</title>
+      <link>http://example.org/protocol/028-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEtcpip%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Mon, 29 Jul 2013 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/protocol/028-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEtcpip%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍协议 - TCP/IP的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有一定基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】算法：计算几何详解与实践</title>
+      <link>http://example.org/assembly/010-%E6%8A%80%E6%9C%AF%E5%90%91%E7%AE%97%E6%B3%95%E8%AE%A1%E7%AE%97%E5%87%A0%E4%BD%95%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Thu, 13 Jun 2013 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/010-%E6%8A%80%E6%9C%AF%E5%90%91%E7%AE%97%E6%B3%95%E8%AE%A1%E7%AE%97%E5%87%A0%E4%BD%95%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析算法 - 计算几何的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 7.5/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】驱动：WDM详解与实践</title>
+      <link>http://example.org/assembly/051-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8wdm%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sun, 09 Jun 2013 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/051-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8wdm%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析驱动 - WDM的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 6.0/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】x86 汇编入门：从寄存器到内存管理完整教程</title>
+      <link>http://example.org/assembly/001-%E6%8A%80%E6%9C%AF%E5%90%91x86-%E6%B1%87%E7%BC%96%E5%85%A5%E9%97%A8%E4%BB%8E%E5%AF%84%E5%AD%98%E5%99%A8%E5%88%B0%E5%86%85%E5%AD%98%E7%AE%A1%E7%90%86%E5%AE%8C%E6%95%B4%E6%95%99%E7%A8%8B/</link>
+      <pubDate>Wed, 15 May 2013 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/001-%E6%8A%80%E6%9C%AF%E5%90%91x86-%E6%B1%87%E7%BC%96%E5%85%A5%E9%97%A8%E4%BB%8E%E5%AF%84%E5%AD%98%E5%99%A8%E5%88%B0%E5%86%85%E5%AD%98%E7%AE%A1%E7%90%86%E5%AE%8C%E6%95%B4%E6%95%99%E7%A8%8B/</guid>
+      <description>本文详细介绍 x86 架构下的寄存器使用、内存寻址模式、以及基本的汇编指令。适合有一定 C 语言基础的读者深入理解底层原理。内容包括：EAX/EBX/ECX/EDX 等通用寄存器的用途，段寄存器和控制寄存器的作用，实模式和保护模式的区别，内存分段和分页机制，以及常用汇编指令如 MOV、ADD、SUB、JMP、CALL 等的详细解析。附带完整的代码示例和实验环境搭建指南。
+📊 评分详情    维度 得分     技术深度 7.5/10   实用性 7.5/10   原创性 5/10   影响力 6/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】算法：动态规划详解与实践</title>
+      <link>http://example.org/algorithm/029-%E6%8A%80%E6%9C%AF%E5%90%91%E7%AE%97%E6%B3%95%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Mon, 18 Mar 2013 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/029-%E6%8A%80%E6%9C%AF%E5%90%91%E7%AE%97%E6%B3%95%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍算法 - 动态规划的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有一定基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】驱动：WDM详解与实践</title>
+      <link>http://example.org/assembly/053-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8wdm%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Thu, 10 Jan 2013 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/053-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8wdm%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析驱动 - WDM的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 6.0/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】驱动：中断处理详解与实践</title>
+      <link>http://example.org/hardware/074-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8%E4%B8%AD%E6%96%AD%E5%A4%84%E7%90%86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Wed, 21 Nov 2012 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/074-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8%E4%B8%AD%E6%96%AD%E5%A4%84%E7%90%86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>手写实现一个简化版的驱动 - 中断处理，帮助理解其工作原理。代码精简但功能完整，适合学习和参考。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 6.0/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>Windows 驱动开发笔记 - WDM 框架详解与实战代码</title>
+      <link>http://example.org/assembly/012-windows-%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E7%AC%94%E8%AE%B0-wdm-%E6%A1%86%E6%9E%B6%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E6%88%98%E4%BB%A3%E7%A0%81/</link>
+      <pubDate>Sat, 03 Nov 2012 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/012-windows-%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E7%AC%94%E8%AE%B0-wdm-%E6%A1%86%E6%9E%B6%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E6%88%98%E4%BB%A3%E7%A0%81/</guid>
+      <description>记录学习 Windows Driver Model 的心得，包括驱动入口、IRP 处理、设备对象创建等核心概念。本文通过实际代码示例演示如何编写一个完整的字符设备驱动，涵盖 DriverEntry 入口函数、AddDevice 即插即用处理、Dispatch 分发函数编写、IRP 请求处理流程等关键内容。还讨论了内核模式与用户模式的通信机制、同步与异步 IO 处理、以及驱动调试技巧。附带完整可编译的驱动代码和项目配置说明。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 7.5/10   原创性 5/10   影响力 8/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】驱动：Linux Driver详解与实践</title>
+      <link>http://example.org/assembly/100-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8linux-driver%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sat, 22 Sep 2012 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/100-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8linux-driver%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>记录学习驱动 - Linux Driver的心得体会，包括遇到的坑和解决方案。从入门到进阶，涵盖常见使用场景和最佳实践。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】逆向：IDA详解与实践</title>
+      <link>http://example.org/algorithm/077-%E6%8A%80%E6%9C%AF%E5%90%91%E9%80%86%E5%90%91ida%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Thu, 02 Aug 2012 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/077-%E6%8A%80%E6%9C%AF%E5%90%91%E9%80%86%E5%90%91ida%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>手写实现一个简化版的逆向 - IDA，帮助理解其工作原理。代码精简但功能完整，适合学习和参考。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 6.0/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】算法：图论详解与实践</title>
+      <link>http://example.org/algorithm/076-%E6%8A%80%E6%9C%AF%E5%90%91%E7%AE%97%E6%B3%95%E5%9B%BE%E8%AE%BA%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sat, 21 Jan 2012 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/076-%E6%8A%80%E6%9C%AF%E5%90%91%E7%AE%97%E6%B3%95%E5%9B%BE%E8%AE%BA%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>手写实现一个简化版的算法 - 图论，帮助理解其工作原理。代码精简但功能完整，适合学习和参考。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 6.0/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】逆向：OllyDbg详解与实践</title>
+      <link>http://example.org/algorithm/020-%E6%8A%80%E6%9C%AF%E5%90%91%E9%80%86%E5%90%91ollydbg%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sun, 25 Dec 2011 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/020-%E6%8A%80%E6%9C%AF%E5%90%91%E9%80%86%E5%90%91ollydbg%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍逆向 - OllyDbg的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有基础基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】内核：文件系统详解与实践</title>
+      <link>http://example.org/assembly/003-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Thu, 25 Aug 2011 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/003-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析内核 - 文件系统的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 7.5/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】驱动：中断处理详解与实践</title>
+      <link>http://example.org/hardware/075-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8%E4%B8%AD%E6%96%AD%E5%A4%84%E7%90%86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Tue, 16 Aug 2011 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/075-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8%E4%B8%AD%E6%96%AD%E5%A4%84%E7%90%86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>手写实现一个简化版的驱动 - 中断处理，帮助理解其工作原理。代码精简但功能完整，适合学习和参考。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 6.0/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】汇编：内存寻址详解与实践</title>
+      <link>http://example.org/assembly/098-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96%E5%86%85%E5%AD%98%E5%AF%BB%E5%9D%80%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Thu, 16 Jun 2011 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/098-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96%E5%86%85%E5%AD%98%E5%AF%BB%E5%9D%80%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>对比分析汇编 - 内存寻址的多种实现方案，包括各自的优缺点和适用场景。通过性能测试给出选型建议。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】内核：进程调度详解与实践</title>
+      <link>http://example.org/algorithm/099-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E8%BF%9B%E7%A8%8B%E8%B0%83%E5%BA%A6%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Fri, 13 May 2011 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/099-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E8%BF%9B%E7%A8%8B%E8%B0%83%E5%BA%A6%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>对比分析内核 - 进程调度的多种实现方案，包括各自的优缺点和适用场景。通过性能测试给出选型建议。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】算法：字符串详解与实践</title>
+      <link>http://example.org/algorithm/019-%E6%8A%80%E6%9C%AF%E5%90%91%E7%AE%97%E6%B3%95%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sun, 24 Apr 2011 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/019-%E6%8A%80%E6%9C%AF%E5%90%91%E7%AE%97%E6%B3%95%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍算法 - 字符串的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有基础基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】汇编：x86详解与实践</title>
+      <link>http://example.org/assembly/097-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96x86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Fri, 24 Dec 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/097-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96x86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>记录学习汇编 - x86的心得体会，包括遇到的坑和解决方案。从入门到进阶，涵盖常见使用场景和最佳实践。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】协议：TCP/IP详解与实践</title>
+      <link>http://example.org/assembly/005-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEtcpip%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Fri, 12 Nov 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/005-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEtcpip%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析协议 - TCP/IP的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 7.5/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】内核：进程调度详解与实践</title>
+      <link>http://example.org/assembly/004-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E8%BF%9B%E7%A8%8B%E8%B0%83%E5%BA%A6%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Mon, 27 Sep 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/004-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E8%BF%9B%E7%A8%8B%E8%B0%83%E5%BA%A6%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析内核 - 进程调度的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 7.5/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】协议：RTP详解与实践</title>
+      <link>http://example.org/protocol/016-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AErtp%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sat, 04 Sep 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/protocol/016-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AErtp%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍协议 - RTP的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有基础基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】汇编：x86详解与实践</title>
+      <link>http://example.org/assembly/014-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96x86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Tue, 13 Jul 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/014-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96x86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍汇编 - x86的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有进阶基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】汇编：x86详解与实践</title>
+      <link>http://example.org/assembly/073-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96x86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sun, 16 May 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/073-%E6%8A%80%E6%9C%AF%E5%90%91%E6%B1%87%E7%BC%96x86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>手写实现一个简化版的汇编 - x86，帮助理解其工作原理。代码精简但功能完整，适合学习和参考。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 6.0/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】编译：GCC详解与实践</title>
+      <link>http://example.org/assembly/041-%E6%8A%80%E6%9C%AF%E5%90%91%E7%BC%96%E8%AF%91gcc%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sat, 03 Apr 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/assembly/041-%E6%8A%80%E6%9C%AF%E5%90%91%E7%BC%96%E8%AF%91gcc%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析编译 - GCC的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 6.0/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】算法：图论详解与实践</title>
+      <link>http://example.org/algorithm/006-%E6%8A%80%E6%9C%AF%E5%90%91%E7%AE%97%E6%B3%95%E5%9B%BE%E8%AE%BA%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Tue, 30 Mar 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/006-%E6%8A%80%E6%9C%AF%E5%90%91%E7%AE%97%E6%B3%95%E5%9B%BE%E8%AE%BA%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>深入分析算法 - 图论的设计思想和实现细节。通过源码级别的讲解，帮助读者理解底层机制。附带完整的实验环境和测试代码。
+📊 评分详情    维度 得分     技术深度 7.5/10   实用性 5/10   原创性 7.5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】内核：驱动模型详解与实践</title>
+      <link>http://example.org/hardware/015-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Mon, 15 Mar 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/015-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍内核 - 驱动模型的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有一定基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】协议：HTTP详解与实践</title>
+      <link>http://example.org/protocol/017-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEhttp%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Tue, 26 Jan 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/protocol/017-%E6%8A%80%E6%9C%AF%E5%90%91%E5%8D%8F%E8%AE%AEhttp%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍协议 - HTTP的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有基础基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】编译：词法分析详解与实践</title>
+      <link>http://example.org/algorithm/007-%E6%8A%80%E6%9C%AF%E5%90%91%E7%BC%96%E8%AF%91%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Tue, 12 Jan 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/007-%E6%8A%80%E6%9C%AF%E5%90%91%E7%BC%96%E8%AF%91%E8%AF%8D%E6%B3%95%E5%88%86%E6%9E%90%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍编译 - 词法分析的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有一定基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 6.0/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】算法：字符串详解与实践</title>
+      <link>http://example.org/algorithm/018-%E6%8A%80%E6%9C%AF%E5%90%91%E7%AE%97%E6%B3%95%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Fri, 01 Jan 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/algorithm/018-%E6%8A%80%E6%9C%AF%E5%90%91%E7%AE%97%E6%B3%95%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍算法 - 字符串的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有基础基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+  </channel>
+</rss>
