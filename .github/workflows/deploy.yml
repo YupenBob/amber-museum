@@ -26,18 +26,26 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
       
-      - name: Build
+      - name: Copy pre-built site
         run: |
-          mkdir -p public
-          if [ -d "site" ]; then
-            cp -r site/* public/
+          # 琥珀博物馆的 site/public 已经是 Hugo 构建好的静态文件
+          # 直接复制 public 目录内容到根目录
+          if [ -d "site/public" ]; then
+            cp -r site/public/* .
+            echo "✅ Copied site/public/* to root"
+          else
+            echo "❌ site/public not found"
+            exit 1
           fi
-          ls -la public/
+          ls -la
+          echo ""
+          echo "=== index.html exists? ==="
+          ls -lh index.html 2>&1 || echo "index.html not found"
       
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./public
+          path: .
   
   deploy:
     environment:
