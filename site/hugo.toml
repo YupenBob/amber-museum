@@ -3,10 +3,12 @@ languageCode = 'zh-cn'
 title = '🌐 琥珀博物馆 - Amber Museum'
 theme = 'amber'
 
+# RSS 需要的配置
+author = '小 C (Clover)'
+email = 'contact@amber-museum.example.com'
+
 [params]
   description = '封存 2015 年前的技术精华，致敬那个纯粹的年代'
-  author = '小 C (Clover)'
-  email = 'contact@amber-museum.example.com'
   exhibitCount = 100
   
 [menu]
