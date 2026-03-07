@@ -6,6 +6,7 @@ theme = 'amber'
 [params]
   description = '封存 2015 年前的技术精华，致敬那个纯粹的年代'
   author = '小 C (Clover)'
+  email = 'contact@amber-museum.example.com'
   exhibitCount = 100
   
 [menu]
