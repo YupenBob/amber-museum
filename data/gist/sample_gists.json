@@ -1,0 +1,57 @@
+[
+  {
+    "source": "gist",
+    "title": "QuickSort implementation in C with optimization",
+    "description": "Optimized QuickSort with median-of-three pivot selection and insertion sort for small arrays",
+    "link": "https://gist.github.com/user1/abc123",
+    "author": "AlgoWizard",
+    "keyword": "algorithm",
+    "post_time": "2013-07-20T08:30:00",
+    "timestamp": 1374307800,
+    "crawled_at": "2026-03-02T12:45:00"
+  },
+  {
+    "source": "gist",
+    "title": "Linux kernel module - simple character device",
+    "description": "Minimal example of a Linux kernel module implementing a character device with read/write operations",
+    "link": "https://gist.github.com/user2/def456",
+    "author": "KernelHacker",
+    "keyword": "kernel",
+    "post_time": "2014-05-10T16:20:00",
+    "timestamp": 1399737600,
+    "crawled_at": "2026-03-02T12:45:00"
+  },
+  {
+    "source": "gist",
+    "title": "x86 Bootloader in Assembly",
+    "description": "A simple 512-byte bootloader that prints 'Hello World' in protected mode",
+    "link": "https://gist.github.com/user3/ghi789",
+    "author": "BootMaster",
+    "keyword": "assembly",
+    "post_time": "2012-12-05T10:00:00",
+    "timestamp": 1354701600,
+    "crawled_at": "2026-03-02T12:45:00"
+  },
+  {
+    "source": "gist",
+    "title": "TCP stack implementation in userspace",
+    "description": "Educational TCP/IP stack implementation using raw sockets, for learning network protocols",
+    "link": "https://gist.github.com/user4/jkl012",
+    "author": "NetworkNinja",
+    "keyword": "network",
+    "post_time": "2014-09-15T13:45:00",
+    "timestamp": 1410788700,
+    "crawled_at": "2026-03-02T12:45:00"
+  },
+  {
+    "source": "gist",
+    "title": "Binary search tree with AVL balancing",
+    "description": "Complete AVL tree implementation with rotation operations and balance factor tracking",
+    "link": "https://gist.github.com/user5/mno345",
+    "author": "DataStructurePro",
+    "keyword": "data-structure",
+    "post_time": "2013-03-22T09:15:00",
+    "timestamp": 1363942500,
+    "crawled_at": "2026-03-02T12:45:00"
+  }
+]

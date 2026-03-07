@@ -1,0 +1,19 @@
+{{ define "main" }}
+<section class="exhibits-grid">
+    <h1>📚 {{ .Title }}</h1>
+    <p class="subtitle">{{ len .Pages }} 个展品</p>
+    
+    <div class="cards">
+        {{ range .Pages }}
+        <div class="card">
+            <h3><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
+            <p>{{ .Summary | truncate 100 }}</p>
+            <div class="exhibit-meta">
+                <span class="meta-item"><strong>来源:</strong> {{ .Params.source }}</span>
+                <span class="meta-item"><strong>评分:</strong> <span class="score-badge">{{ .Params.score }}/10</span></span>
+            </div>
+        </div>
+        {{ end }}
+    </div>
+</section>
+{{ end }}

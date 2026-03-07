@@ -1,0 +1,31 @@
+{{ define "title" }}{{ .Title }} | 琥珀博物馆{{ end }}
+
+{{ define "main" }}
+<article class="exhibit-page">
+    <header>
+        <h1>{{ .Title }}</h1>
+        <div class="exhibit-meta">
+            <span class="meta-item"><strong>来源:</strong> {{ .Params.source }}</span>
+            <span class="meta-item"><strong>时间:</strong> {{ .Params.postTime }}</span>
+            <span class="meta-item"><strong>展区:</strong> {{ .Params.section }}</span>
+            <span class="meta-item"><strong>评分:</strong> <span class="score-badge">{{ .Params.score }}/10</span></span>
+        </div>
+    </header>
+    
+    <section class="exhibit-content">
+        {{ .Content }}
+    </section>
+    
+    {{ if .Params.link }}
+    <footer>
+        <p><a href="{{ .Params.link }}" target="_blank" rel="noopener">🔗 原始链接</a></p>
+    </footer>
+    {{ end }}
+</article>
+
+<nav class="exhibit-nav">
+    {{ with .PrevPage }}<a href="{{ .Permalink }}">← {{ .Title }}</a>{{ end }}
+    <a href="/">🏠 返回首页</a>
+    {{ with .NextPage }}<a href="{{ .Permalink }}">{{ .Title }} →</a>{{ end }}
+</nav>
+{{ end }}

@@ -1,0 +1,15 @@
+{
+  "total_items": 229,
+  "elite_items": 24,
+  "elite_ratio": 10.48,
+  "avg_score": 5.73,
+  "max_score": 6.93,
+  "min_score": 5.3,
+  "score_distribution": {
+    "9-10": 0,
+    "8-9": 0,
+    "7-8": 0,
+    "6-7": 61,
+    "below_6": 168
+  }
+}

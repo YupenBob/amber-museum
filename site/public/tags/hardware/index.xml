@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>hardware on My New Hugo Site</title>
+    <link>http://example.org/tags/hardware/</link>
+    <description>Recent content in hardware on My New Hugo Site</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 20 Oct 2015 00:00:00 +0000</lastBuildDate><atom:link href="http://example.org/tags/hardware/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GPIO - 驱动示例实现</title>
+      <link>http://example.org/hardware/096-gpio-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</link>
+      <pubDate>Tue, 20 Oct 2015 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/096-gpio-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</guid>
+      <description>// 驱动示例 - GPIO // Implementation in C/C++/Python // Created: 2015-10-20
+📊 评分详情    维度 得分     技术深度 5/10   实用性 6.0/10   原创性 5/10   影响力 5/10   时代价值 8/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>字符设备 - 驱动示例实现</title>
+      <link>http://example.org/hardware/095-%E5%AD%97%E7%AC%A6%E8%AE%BE%E5%A4%87-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</link>
+      <pubDate>Sun, 23 Aug 2015 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/095-%E5%AD%97%E7%AC%A6%E8%AE%BE%E5%A4%87-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</guid>
+      <description>// 驱动示例 - 字符设备 // Implementation in C/C++/Python // Created: 2015-08-23
+📊 评分详情    维度 得分     技术深度 5/10   实用性 6.0/10   原创性 5/10   影响力 5/10   时代价值 8/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】内核：驱动模型详解与实践</title>
+      <link>http://example.org/hardware/038-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Wed, 25 Feb 2015 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/038-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍内核 - 驱动模型的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有一定基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 8/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】内核：驱动模型详解与实践</title>
+      <link>http://example.org/hardware/089-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Sat, 20 Dec 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/089-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>手写实现一个简化版的内核 - 驱动模型，帮助理解其工作原理。代码精简但功能完整，适合学习和参考。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 6.0/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>GPIO - 驱动示例实现</title>
+      <link>http://example.org/hardware/083-gpio-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</link>
+      <pubDate>Sun, 07 Dec 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/083-gpio-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</guid>
+      <description>// 驱动示例 - GPIO // Implementation in C/C++/Python // Created: 2014-12-07
+📊 评分详情    维度 得分     技术深度 5/10   实用性 6.0/10   原创性 5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>块设备 - 驱动示例实现</title>
+      <link>http://example.org/hardware/084-%E5%9D%97%E8%AE%BE%E5%A4%87-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</link>
+      <pubDate>Wed, 24 Sep 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/084-%E5%9D%97%E8%AE%BE%E5%A4%87-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</guid>
+      <description>// 驱动示例 - 块设备 // Implementation in C/C++/Python // Created: 2014-09-24
+📊 评分详情    维度 得分     技术深度 5/10   实用性 6.0/10   原创性 5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>I2C - 驱动示例实现</title>
+      <link>http://example.org/hardware/085-i2c-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</link>
+      <pubDate>Wed, 27 Aug 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/085-i2c-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</guid>
+      <description>// 驱动示例 - I2C // Implementation in C/C++/Python // Created: 2014-08-27
+📊 评分详情    维度 得分     技术深度 5/10   实用性 6.0/10   原创性 5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>块设备 - 驱动示例实现</title>
+      <link>http://example.org/hardware/086-%E5%9D%97%E8%AE%BE%E5%A4%87-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</link>
+      <pubDate>Sat, 10 May 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/086-%E5%9D%97%E8%AE%BE%E5%A4%87-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</guid>
+      <description>// 驱动示例 - 块设备 // Implementation in C/C++/Python // Created: 2014-05-10
+📊 评分详情    维度 得分     技术深度 5/10   实用性 6.0/10   原创性 5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>字符设备 - 驱动示例实现</title>
+      <link>http://example.org/hardware/088-%E5%AD%97%E7%AC%A6%E8%AE%BE%E5%A4%87-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</link>
+      <pubDate>Thu, 24 Apr 2014 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/088-%E5%AD%97%E7%AC%A6%E8%AE%BE%E5%A4%87-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</guid>
+      <description>// 驱动示例 - 字符设备 // Implementation in C/C++/Python // Created: 2014-04-24
+📊 评分详情    维度 得分     技术深度 5/10   实用性 6.0/10   原创性 5/10   影响力 5/10   时代价值 9/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】驱动：中断处理详解与实践</title>
+      <link>http://example.org/hardware/074-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8%E4%B8%AD%E6%96%AD%E5%A4%84%E7%90%86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Wed, 21 Nov 2012 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/074-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8%E4%B8%AD%E6%96%AD%E5%A4%84%E7%90%86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>手写实现一个简化版的驱动 - 中断处理，帮助理解其工作原理。代码精简但功能完整，适合学习和参考。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 6.0/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】驱动：中断处理详解与实践</title>
+      <link>http://example.org/hardware/075-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8%E4%B8%AD%E6%96%AD%E5%A4%84%E7%90%86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Tue, 16 Aug 2011 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/075-%E6%8A%80%E6%9C%AF%E5%90%91%E9%A9%B1%E5%8A%A8%E4%B8%AD%E6%96%AD%E5%A4%84%E7%90%86%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>手写实现一个简化版的驱动 - 中断处理，帮助理解其工作原理。代码精简但功能完整，适合学习和参考。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 5/10   原创性 6.0/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>字符设备 - 驱动示例实现</title>
+      <link>http://example.org/hardware/070-%E5%AD%97%E7%AC%A6%E8%AE%BE%E5%A4%87-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</link>
+      <pubDate>Sat, 13 Nov 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/070-%E5%AD%97%E7%AC%A6%E8%AE%BE%E5%A4%87-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</guid>
+      <description>// 驱动示例 - 字符设备 // Implementation in C/C++/Python // Created: 2010-11-13
+📊 评分详情    维度 得分     技术深度 5/10   实用性 6.0/10   原创性 5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>【技术向】内核：驱动模型详解与实践</title>
+      <link>http://example.org/hardware/015-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</link>
+      <pubDate>Mon, 15 Mar 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/015-%E6%8A%80%E6%9C%AF%E5%90%91%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3%E4%B8%8E%E5%AE%9E%E8%B7%B5/</guid>
+      <description>本文详细介绍内核 - 驱动模型的核心原理和实现方法。从基础概念入手，逐步深入到高级应用，包含完整的代码示例和实战技巧。适合有一定基础的开发者系统学习。
+📊 评分详情    维度 得分     技术深度 5/10   实用性 9.0/10   原创性 5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+    <item>
+      <title>GPIO - 驱动示例实现</title>
+      <link>http://example.org/hardware/071-gpio-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</link>
+      <pubDate>Mon, 04 Jan 2010 00:00:00 +0000</pubDate>
+      
+      <guid>http://example.org/hardware/071-gpio-%E9%A9%B1%E5%8A%A8%E7%A4%BA%E4%BE%8B%E5%AE%9E%E7%8E%B0/</guid>
+      <description>// 驱动示例 - GPIO // Implementation in C/C++/Python // Created: 2010-01-04
+📊 评分详情    维度 得分     技术深度 5/10   实用性 6.0/10   原创性 5/10   影响力 5/10   时代价值 10/10     📅 收录时间：2026-03-05 | 🏛️ 琥珀博物馆 Beta</description>
+    </item>
+    
+  </channel>
+</rss>

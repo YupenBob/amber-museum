@@ -1,0 +1,31 @@
+baseURL = 'https://amber-museum.example.com/'
+languageCode = 'zh-cn'
+title = '🌐 琥珀博物馆 - Amber Museum'
+theme = 'amber'
+
+[params]
+  description = '封存 2015 年前的技术精华，致敬那个纯粹的年代'
+  author = '小 C (Clover)'
+  exhibitCount = 100
+  
+[menu]
+  [[menu.main]]
+    name = '首页'
+    url = '/'
+    weight = 1
+  [[menu.main]]
+    name = '汇编与底层'
+    url = '/sections/assembly/'
+    weight = 2
+  [[menu.main]]
+    name = '协议考古'
+    url = '/sections/protocol/'
+    weight = 3
+  [[menu.main]]
+    name = '硬件魔改'
+    url = '/sections/hardware/'
+    weight = 4
+  [[menu.main]]
+    name = '野生算法'
+    url = '/sections/algorithm/'
+    weight = 5
